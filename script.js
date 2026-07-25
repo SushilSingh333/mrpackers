@@ -191,7 +191,11 @@
       b.setAttribute('role', 'tab');
       b.setAttribute('aria-label', 'Review by ' + r.name);
       b.setAttribute('aria-selected', String(i === 0));
-      b.innerHTML = '<img src="' + r.photo + '" alt="" />';
+      var thumbImg = document.createElement('img');
+      thumbImg.src = r.photo;
+      thumbImg.alt = '';
+      thumbImg.loading = 'lazy';
+      b.appendChild(thumbImg);
       b.addEventListener('click', function () { goTo(i); });
       revThumbs.appendChild(b);
     });
