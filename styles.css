@@ -563,7 +563,7 @@ p{ margin:0 0 14px; }
 .footer__col a:hover{ opacity:1; transform:translateX(3px); }
 .footer__contact li{ line-height:1.6; }
 
-.socials{ display:flex; gap:9px; }
+.socials{ display:flex; flex-wrap:wrap; gap:9px; max-width:156px; }
 .socials a{
   width:32px; height:32px; border-radius:9px; display:grid; place-items:center;
   background:rgba(255,255,255,.14); transition:background .3s ease, transform .35s var(--ease);
