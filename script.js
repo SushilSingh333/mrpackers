@@ -1,5 +1,5 @@
 /* =========================================================
-   Positive Moving — script.js
+   MrMoversPackers script.js
    ========================================================= */
 (function () {
   'use strict';
@@ -137,7 +137,7 @@
       name: 'Rohit Malhotra',
       role: 'Business Owner, Indore',
       photo: 'images/review-1.jpg',
-      text: 'Our office shifted over a single weekend. Monday morning, every desk, file and system was already in place \u2014 the team barely lost an hour of work.'
+      text: 'Our office shifted over a single weekend. Monday morning, every desk, file and system was already in place, and the team barely lost an hour of work.'
     },
     {
       name: 'Priya Nair',
@@ -161,7 +161,7 @@
       name: 'Aman Verma',
       role: 'Software Engineer, Bengaluru',
       photo: 'images/review-5.jpg',
-      text: 'I booked over a phone call and they handled the rest end to end \u2014 packing, transport, unpacking. Easily the smoothest shifting I have had.'
+      text: 'I booked over a phone call and they handled the rest end to end, from packing and transport to unpacking. Easily the smoothest shifting I have had.'
     },
     {
       name: 'Karan Mehta',
